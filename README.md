@@ -23,6 +23,26 @@
 
 ---
 
+## ✦ Interface Preview
+
+### 1. Dashboard & File Explorer
+![Dashboard Preview](preview/dashboard.png)
+
+### 2. Login Screen
+![Login Screen](preview/login_page.png)
+
+### 3. Integrated Monaco Code Editor
+| Code Editor (with Explorer) | Fullscreen Code Editor |
+|---|---|
+| ![Editor Preview](preview/editor_preview.png) | ![Full Page Editor](preview/full_page_editor_preview.png) |
+
+### 4. Dedicated Document & Media Viewers
+| Image Viewer (with Zoom Controls) | PDF Document Viewer |
+|---|---|
+| ![Image Preview](preview/image_preview.png) | ![PDF Preview](preview/pdf_preview.png) |
+
+---
+
 ## ✦ Key Features
 
 - **Intuitive File & Folder Management**:
@@ -77,6 +97,13 @@ personal-file-hub/
 ├── .github/
 │   └── workflows/
 │       └── deploy.yml          # GitHub Actions automated deployment for GitHub Pages
+├── preview/                    # Application UI screenshots
+│   ├── dashboard.png
+│   ├── editor_preview.png
+│   ├── full_page_editor_preview.png
+│   ├── image_preview.png
+│   ├── login_page.png
+│   └── pdf_preview.png
 ├── backend/
 │   ├── auth.py                 # JWT token generation & password verification
 │   ├── create_user.py          # Utility script to generate user accounts

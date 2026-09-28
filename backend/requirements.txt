@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+supabase
+python-jose[cryptography]
+passlib
+bcrypt==5.0.0
+pydantic

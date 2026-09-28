@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #070b12;
+  --header: #0c111b;
+  --sidebar: #0a1019;
+  --surface: #0f1622;
+  --surface-2: #141d2b;
+  --surface-hover: #182334;
+  --line: #202d3d;
+  --line-soft: #172231;
+  --text: #eef6fb;
+  --muted: #8293a8;
+  --subtle: #56687d;
+  --cyan: #36d8db;
+  --cyan-bright: #68f1ed;
+  --cyan-soft: #153d46;
+  --cyan-dark: #0e2a30;
+  --violet: #9d83f7;
+  --violet-soft: #7c5cff;
+  --danger: #ff7185;
+  --folder: #62d7d4;
+  color-scheme: dark;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1b2636;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2a3a50;
+}
+
+/* Selection */
+::selection {
+  background: #154552;
+  color: #eef6fb;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes progressPulse {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(50%); }
+  100% { transform: translateX(200%); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.18s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-modal-enter {
+  animation: slideUp 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-toast-enter {
+  animation: toastIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-progress-infinite {
+  animation: progressPulse 1.4s ease-in-out infinite;
+}
+
+/* Monaco Editor Container Full Fit */
+.monaco-editor-container {
+  height: 100% !important;
+  width: 100% !important;
+}
+
+/* Subtle background grid pattern for login screen */
+.bg-grid-pattern {
+  background-image: 
+    linear-gradient(to right, rgba(34, 52, 69, 0.15) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 52, 69, 0.15) 1px, transparent 1px);
+  background-size: 32px 32px;
+}

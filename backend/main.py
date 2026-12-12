@@ -109,6 +109,22 @@ async def root():
     return {"success": True, "message": "Personal File Hub API is working!"}
 
 
+@app.api_route("/health", methods=["GET", "HEAD"])
+def health():
+    """Verify the API and Supabase PostgreSQL connection are active."""
+    try:
+        supabase.table("users").select("id").limit(1).execute()
+        return {
+            "status": "online",
+            "service": "Personal File Hub API",
+            "version": app.version,
+            "database": "connected",
+        }
+    except Exception as e:
+        print("Health check error:", e)
+        raise HTTPException(status_code=503, detail="Database unavailable")
+
+
 @app.post("/login")
 async def login(request: LoginRequest):
     result = (
